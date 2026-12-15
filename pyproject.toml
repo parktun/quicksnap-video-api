@@ -1,0 +1,10 @@
+[project]
+name = "quicksnap-video-backend"
+version = "0.1.0"
+description = "Lightweight yt-dlp + FastAPI backend for QuickSnap"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115.0",
+  "uvicorn[standard]>=0.32.0",
+  "yt-dlp>=2025.1.0",
+]
